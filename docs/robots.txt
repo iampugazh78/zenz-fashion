@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iampugazh78.github.io/zenz-fashion/sitemap.xml

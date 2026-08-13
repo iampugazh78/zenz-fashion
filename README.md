@@ -4,8 +4,8 @@ Considered tailoring for women who dress for how they move.
 
 Scroll-driven animated brand site — a single continuous studio film revealed by proximity, with editorial collection, atelier, and lookbook sections.
 
-- **Live site:** https://zenz-fashion.higgsfield.app
-- **Stack:** TanStack Start (React 19 + Vite, SSR), Tailwind CSS v4, deployed as one Cloudflare Worker
+- **Live site:** https://iampugazh78.github.io/zenz-fashion/
+- **Stack:** TanStack Start (React 19 + Vite, SSR), Tailwind CSS v4, deployed to GitHub Pages as a static export
 - **Design:** Playfair Display + Outfit, palette `paper #F4F4F5 / ink #17171A / muted #6E6E76 / accent #C0254A`, single-shot scroll-scrub film hero
 
 ## Structure
@@ -31,6 +31,7 @@ bun run build      # type-check + SSR production build
 
 ## Deploy
 
-The production site deploys automatically from the main branch of the source
-pipeline (Cloudflare Workers build). GitHub Pages hosts a static preview
-redirect to the live site.
+The site is statically exported and hosted on **GitHub Pages** at
+https://iampugazh78.github.io/zenz-fashion/ — no external platform host.
+The export lives in `docs/` and GitHub Pages serves it automatically from
+the `main` branch.
