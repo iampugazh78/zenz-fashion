@@ -1,11 +1,8 @@
 {
-  "name": "tanstack_start_ts",
+  "name": "zenz-app",
   "private": true,
   "sideEffects": false,
   "type": "module",
-  "workspaces": [
-    "packages/*"
-  ],
   "scripts": {
     "dev": "vite dev",
     "dev:design": "HF_DESIGN_INSPECTOR=1 vite dev --mode design",
@@ -24,10 +21,6 @@
     "@base-ui/react": "1.5.0",
     "@fontsource/outfit": "^5.1.1",
     "@fontsource/playfair-display": "^5.1.1",
-    "@higgsfield/app-landing": "workspace:*",
-    "@higgsfield/fnf": "workspace:*",
-    "@higgsfield/fnf-react": "workspace:*",
-    "@higgsfield/quanta": "workspace:*",
     "@phosphor-icons/react": "^2.1.10",
     "@shadcn/react": "^0.2.1",
     "@tailwindcss/vite": "^4.3.2",

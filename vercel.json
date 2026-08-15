@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "other",
-  "installCommand": "",
-  "buildCommand": "",
+  "installCommand": "echo 'Static export — skipping install (docs/ is prebuilt)'",
+  "buildCommand": "echo 'Static export — skipping build (docs/ is prebuilt)'",
   "outputDirectory": "docs",
   "rewrites": [
     {

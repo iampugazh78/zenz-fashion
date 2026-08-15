@@ -21,13 +21,10 @@ public/                   shared public assets
 
 ## Local development
 
-Run from `app/`:
-
-```bash
-bun install
-bun run dev        # local dev server
-bun run build      # type-check + SSR production build
-```
+The app source in `app/` depends on private `@higgsfield/*` workspace
+packages that exist only on the Higgsfield build platform, so it cannot be
+installed standalone from this repo. The deployable artifact is the static
+export in `docs/`; preview it locally with `npx serve docs`.
 
 ## Deploy
 
@@ -37,6 +34,7 @@ The export lives in `docs/` and GitHub Pages serves it automatically from
 the `main` branch.
 
 **Vercel:** the same `docs/` export deploys to Vercel with no build step —
-`vercel.json` at the repo root points Vercel at `docs/` and rewrites the
-`/zenz-fashion/` asset prefix so the site also serves correctly at the
-Vercel project's root URL.
+`vercel.json` at the repo root skips install/build and serves `docs/`,
+rewriting the `/zenz-fashion/` asset prefix so the site also works at the
+Vercel project's root URL. When importing the repo, leave the **Root
+Directory** at the repo root (`.`) — do not point it at `app/`.
