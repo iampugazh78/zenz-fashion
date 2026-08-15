@@ -35,3 +35,8 @@ The site is statically exported and hosted on **GitHub Pages** at
 https://iampugazh78.github.io/zenz-fashion/ — no external platform host.
 The export lives in `docs/` and GitHub Pages serves it automatically from
 the `main` branch.
+
+**Vercel:** the same `docs/` export deploys to Vercel with no build step —
+`vercel.json` at the repo root points Vercel at `docs/` and rewrites the
+`/zenz-fashion/` asset prefix so the site also serves correctly at the
+Vercel project's root URL.

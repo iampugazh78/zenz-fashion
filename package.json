@@ -1,0 +1,9 @@
+{
+  "name": "zenz",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ZENZ — considered tailoring for women who dress for how they move. Scroll-driven animated brand site.",
+  "scripts": {
+    "build": "echo 'No build step: the static export is committed in docs/ — vercel.json serves it directly (outputDirectory: docs).'"
+  }
+}

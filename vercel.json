@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "other",
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "docs",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/zenz-fashion/index.html"
+    },
+    {
+      "source": "/zenz-fashion",
+      "destination": "/zenz-fashion/"
+    },
+    {
+      "source": "/zenz-fashion/:path*",
+      "destination": "/:path*"
+    }
+  ]
+}
